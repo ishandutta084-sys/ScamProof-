@@ -1,0 +1,64 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Node.js dependencies and frontend builds
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# IDE and OS local files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs, caches, and temporary files
+*.log
+logs/
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Local datasets and large temporary training artifacts
+# Note: backend/models/scamproof_xgboost.json and backend/models/scamproof_metadata.json
+# are intentionally tracked and preserved.
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.joblib
+*.zip
+*.tar.gz
